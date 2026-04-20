@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Consumer.Email.Service\\Consumer.Email.Service.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Producer.User.Registered\\Producer.User.Registered.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Consumer.SMS.Service\\Consumer.SMS.Service.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

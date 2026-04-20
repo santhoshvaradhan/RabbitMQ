@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.sms.service\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|solutionrelative:consumer.sms.service\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.sms.service\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|solutionrelative:consumer.sms.service\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.sms.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|solutionrelative:consumer.sms.service\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.sms.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|solutionrelative:consumer.sms.service\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\rabbitmqconnection .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\rabbitmqconnection .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\rabbitmqchannelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\rabbitmqchannelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\irabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\smsproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\smsproducer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\irabbitmqchannelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\irabbitmqchannelprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\generic\\irabbitmqconnectione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\generic\\irabbitmqconnectione.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\producer.user.registered\\producer.user.registered.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{418DF582-49CE-4321-9FF1-3BA6C2EEC0FC}|Producer.User.Registered\\Producer.User.Registered.csproj|solutionrelative:producer.user.registered\\producer.user.registered.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDEF293-577A-4D9E-A0CA-C60F94E35E1E}|Consumer.Email.Service\\Consumer.Email.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.email.service\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDEF293-577A-4D9E-A0CA-C60F94E35E1E}|Consumer.Email.Service\\Consumer.Email.Service.csproj|solutionrelative:consumer.email.service\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDEF293-577A-4D9E-A0CA-C60F94E35E1E}|Consumer.Email.Service\\Consumer.Email.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.email.service\\consumer.email.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8EDEF293-577A-4D9E-A0CA-C60F94E35E1E}|Consumer.Email.Service\\Consumer.Email.Service.csproj|solutionrelative:consumer.email.service\\consumer.email.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF315477-D9A3-4092-8E8F-E9A6E4389F30}|Consumer.Log.Service\\Consumer.Log.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.log.service\\consumer.log.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF315477-D9A3-4092-8E8F-E9A6E4389F30}|Consumer.Log.Service\\Consumer.Log.Service.csproj|solutionrelative:consumer.log.service\\consumer.log.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|c:\\users\\sures\\source\\repos\\rabbitmq\\consumer.sms.service\\consumer.sms.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{00298331-E0D1-4E21-A0AA-CD4DEC5EB4F4}|Consumer.SMS.Service\\Consumer.SMS.Service.csproj|solutionrelative:consumer.sms.service\\consumer.sms.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|C:\\Users\\sures\\source\\repos\\RabbitMQ\\README.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:README.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\appsettings.json",
+              "RelativeDocumentMoniker": "Consumer.SMS.Service\\appsettings.json",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\appsettings.json",
+              "RelativeToolTip": "Consumer.SMS.Service\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T16:36:55.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\appsettings.Development.json",
+              "RelativeToolTip": "Producer.User.Registered\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T16:31:28.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Consumer.SMS.Service\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\appsettings.Development.json",
+              "RelativeToolTip": "Consumer.SMS.Service\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-19T16:21:55.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Program.cs",
+              "RelativeDocumentMoniker": "Consumer.SMS.Service\\Program.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Program.cs",
+              "RelativeToolTip": "Consumer.SMS.Service\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:17:54.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Worker.cs",
+              "RelativeDocumentMoniker": "Consumer.SMS.Service\\Worker.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Worker.cs",
+              "RelativeToolTip": "Consumer.SMS.Service\\Worker.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAswHEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:06:52.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Program.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Program.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Program.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:05:40.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRabbitMqPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\IRabbitMqPublisher.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqPublisher.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\IRabbitMqPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:47:24.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RabbitMqChannelProvider.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqChannelProvider.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\RabbitMqChannelProvider.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqChannelProvider.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\RabbitMqChannelProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:44:40.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RabbitMqConnection .cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqConnection .cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\RabbitMqConnection .cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqConnection .cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\RabbitMqConnection .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:58:42.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\RabbitMqPublisher.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:47:59.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SmsProducer.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\SmsProducer.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\SmsProducer.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\SmsProducer.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\SmsProducer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:04:49.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRabbitMqChannelProvider.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqChannelProvider.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\IRabbitMqChannelProvider.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqChannelProvider.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\IRabbitMqChannelProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T15:43:49.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T10:20:38.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRabbitMqConnectione.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqConnectione.cs",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Generic\\IRabbitMqConnectione.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Generic\\IRabbitMqConnectione.cs",
+              "RelativeToolTip": "Producer.User.Registered\\Generic\\IRabbitMqConnectione.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T13:57:23.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Producer.User.Registered.csproj",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Producer.User.Registered.csproj",
+              "RelativeDocumentMoniker": "Producer.User.Registered\\Producer.User.Registered.csproj",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Producer.User.Registered\\Producer.User.Registered.csproj",
+              "RelativeToolTip": "Producer.User.Registered\\Producer.User.Registered.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T10:43:32.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Consumer.Email.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Email.Service\\Consumer.Email.Service.csproj",
+              "RelativeDocumentMoniker": "Consumer.Email.Service\\Consumer.Email.Service.csproj",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Email.Service\\Consumer.Email.Service.csproj",
+              "RelativeToolTip": "Consumer.Email.Service\\Consumer.Email.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T10:47:03.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Email.Service\\Worker.cs",
+              "RelativeDocumentMoniker": "Consumer.Email.Service\\Worker.cs",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Email.Service\\Worker.cs",
+              "RelativeToolTip": "Consumer.Email.Service\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T07:49:14.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Consumer.Log.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Log.Service\\Consumer.Log.Service.csproj",
+              "RelativeDocumentMoniker": "Consumer.Log.Service\\Consumer.Log.Service.csproj",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.Log.Service\\Consumer.Log.Service.csproj",
+              "RelativeToolTip": "Consumer.Log.Service\\Consumer.Log.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T10:03:23.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Consumer.SMS.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Consumer.SMS.Service.csproj",
+              "RelativeDocumentMoniker": "Consumer.SMS.Service\\Consumer.SMS.Service.csproj",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\Consumer.SMS.Service\\Consumer.SMS.Service.csproj",
+              "RelativeToolTip": "Consumer.SMS.Service\\Consumer.SMS.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-19T10:03:06.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "README.txt",
+              "DocumentMoniker": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\README.txt",
+              "RelativeDocumentMoniker": "README.txt",
+              "ToolTip": "C:\\Users\\sures\\source\\repos\\RabbitMQ\\README.txt",
+              "RelativeToolTip": "README.txt",
+              "ViewState": "AgIAACAAAAAAAAAAAABRwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-18T16:43:21.113Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

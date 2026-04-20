@@ -1,0 +1,6 @@
+@Producer.User.Registered_HostAddress = http://localhost:5177
+
+GET {{Producer.User.Registered_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
