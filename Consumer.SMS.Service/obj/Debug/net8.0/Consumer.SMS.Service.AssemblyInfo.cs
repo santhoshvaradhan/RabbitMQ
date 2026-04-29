@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Consumer.SMS.Service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a62cb26adc9629e5b4196c28fbde1a680596c848")]
 [assembly: System.Reflection.AssemblyProductAttribute("Consumer.SMS.Service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Consumer.SMS.Service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
